@@ -32,6 +32,7 @@ A leader in long-term emotional consistency and advanced memory architecture.
 ---
 
 ## 🛠️ Essential Ecosystem Tools
+*   **[CharacterAIBots](https://characteraibots.com/character-ai-bot-list)**: A character finder for readers choosing what to roleplay on Character.AI, JanitorAI or SpicyChat. The table can be filtered by platform and character type and shows difficulty before you open a profile.
 *   **[Chub.ai](https://chub.ai)**: The primary hub for sharing and discovering Character Card (V2/V3) standards.
 *   **[OpenRouter](https://openrouter.ai)**: A unified API gateway to access the world's most powerful LLMs for roleplay.
 *   **[Faraday.dev](https://faraday.dev)**: The simplest one-click solution for running roleplay-specialized models on local hardware.
